@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - Kuldeep Kick Style</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Admin Panel</h1>
+<p>Kuldeep Kick Style</p>
+</header>
+
+<section class="card">
+<h2>Add Product</h2>
+
+<input type="text" id="name" placeholder="Product Name"><br><br>
+
+<input type="number" id="price" placeholder="Price"><br><br>
+
+<input type="text" id="image" placeholder="Image URL"><br><br>
+
+<select id="category">
+<option>Shoes</option>
+<option>Clothes</option>
+<option>Accessories</option>
+</select>
+
+<br><br>
+
+<button id="saveBtn">Save Product</button>
+
+<p id="status"></p>
+</section>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
